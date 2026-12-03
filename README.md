@@ -6,9 +6,9 @@ Simulare IoT pentru udarea unei grădini pe baza vremii.
 
 **Echipa:** Filipan Cristian Denis și Oana Rareș  
 **Disciplina:** Tehnici de programare în IoT (TPI)  
-**Stadiu:** CP03 implementat: gateway-ul transmite citirile către backend, care le salvează în SQLite.
+**Stadiu:** CP04 finalizat. Gateway-ul detectează citirile lipsă și salturile de temperatură, iar backend-ul detectează abaterile treptate ale ET₀.
 
-Codul, instrucțiunile și raportul sunt în [folderul CP03](CP03_irigare/).
+[Codul și raportul CP04](CP04_irigare/)
 
 ## Ce face aplicația
 
