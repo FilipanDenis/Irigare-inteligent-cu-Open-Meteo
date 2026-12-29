@@ -1,0 +1,37 @@
+{
+  "model": "Random Forest adâncime 8",
+  "n_train": 1820,
+  "n_validation": 365,
+  "n_test": 212,
+  "validare": {
+    "Ridge α=1": {
+      "mae": 0.48684958055493993,
+      "rmse": 0.6674527841460071
+    },
+    "Ridge α=10": {
+      "mae": 0.48886657011929746,
+      "rmse": 0.668847184621593
+    },
+    "Random Forest adâncime 5": {
+      "mae": 0.48843367333895643,
+      "rmse": 0.6742818009805024
+    },
+    "Random Forest adâncime 8": {
+      "mae": 0.483831783143809,
+      "rmse": 0.6679939418994264
+    }
+  },
+  "baseline_validare": {
+    "mae": 0.5214794520547945,
+    "rmse": 0.7443397368376999
+  },
+  "test_ai": {
+    "mae": 0.48117422049254743,
+    "rmse": 0.638678198262211
+  },
+  "test_baseline": {
+    "mae": 0.4960849056603774,
+    "rmse": 0.7094387231373774
+  },
+  "imbunatatire_mae_pct": 3.005672012532043
+}

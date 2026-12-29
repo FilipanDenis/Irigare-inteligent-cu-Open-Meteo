@@ -1,0 +1,2 @@
+Open-Meteo Historical Weather API, CC BY 4.0
+https://archive-api.open-meteo.com/v1/archive?latitude=47.65&longitude=23.58&start_date=2020-01-01&end_date=2026-07-31&daily=temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean,wind_speed_10m_max,shortwave_radiation_sum,precipitation_sum,et0_fao_evapotranspiration&timezone=Europe%2FBucharest

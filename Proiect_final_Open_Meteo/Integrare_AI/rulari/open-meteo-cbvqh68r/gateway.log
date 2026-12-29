@@ -1,0 +1,80 @@
+Gateway TCP: 127.0.0.1:5056
+[EDGE-AI] Model Random Forest adâncime 8 | cunoscute 7 zile până la 2026-07-01
+[EDGE-AI] ET0 pentru 2026-07-02 = 5.032 mm/zi
+[EDGE] HTTP 201 | et0         | 2026-07-01T00:00 | 0.0 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T00:00 | 0.0 mm
+[EDGE-AI] HTTP 201 - predicție salvată în backend.
+Conexiune zilnică încheiată.
+[EDGE] HTTP 201 | temperatura | 2026-07-01T00:00 | 22.3 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T01:00 | 0.0 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T01:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T01:00 | 22.0 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T02:00 | 0.01 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T02:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T02:00 | 21.9 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T03:00 | 0.01 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T03:00 | 0.0 mm
+[EDGE] HTTP 201 | et0         | 2026-07-01T04:00 | 0.01 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T03:00 | 21.3 C
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T04:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T04:00 | 20.8 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T05:00 | 0.02 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T05:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T05:00 | 21.1 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T06:00 | 0.06 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T06:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T06:00 | 23.1 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T07:00 | 0.15 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T07:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T07:00 | 25.0 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T08:00 | 0.26 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T08:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T08:00 | 26.3 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T09:00 | 0.39 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T09:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T09:00 | 28.3 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T10:00 | 0.51 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T10:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T10:00 | 29.9 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T11:00 | 0.6 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T11:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T11:00 | 30.9 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T12:00 | 0.63 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T12:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T12:00 | 31.1 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T13:00 | 0.56 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T13:00 | 0.3 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T13:00 | 29.4 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T14:00 | 0.5 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T14:00 | 0.4 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T14:00 | 28.1 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T15:00 | 0.51 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T15:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T15:00 | 30.3 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T16:00 | 0.37 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T16:00 | 0.2 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T16:00 | 28.3 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T17:00 | 0.33 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T17:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T17:00 | 28.7 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T18:00 | 0.26 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T18:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T18:00 | 28.7 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T19:00 | 0.13 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T19:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T19:00 | 28.2 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T20:00 | 0.04 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T20:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T20:00 | 26.6 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T21:00 | 0.0 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T21:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T21:00 | 24.8 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T22:00 | 0.01 mm
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T22:00 | 0.0 mm
+[EDGE] HTTP 201 | temperatura | 2026-07-01T22:00 | 23.6 C
+[EDGE] HTTP 201 | et0         | 2026-07-01T23:00 | 0.0 mm
+Conexiune încheiată.
+[EDGE] HTTP 201 | ploaie      | 2026-07-01T23:00 | 0.0 mm
+Conexiune încheiată.
+[EDGE] HTTP 201 | temperatura | 2026-07-01T23:00 | 22.7 C
+Conexiune încheiată.
