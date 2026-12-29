@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Rulari locale si baze de date generate
+rulari/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+
+# Configurare locala
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
